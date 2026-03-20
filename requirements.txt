@@ -1,0 +1,10 @@
+streamlit
+yfinance
+pandas
+numpy
+scikit-learn
+plotly
+textblob
+beautifulsoup4
+requests
+torch
